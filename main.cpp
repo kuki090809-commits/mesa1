@@ -8,7 +8,7 @@ UNA única operación según la opción elegida:
 - Opciones 8 a 12 (medidas reales, float): perímetro de un rectángulo,
   área de un triángulo, longitud de la circunferencia, área de un círculo
   y volumen de una esfera.
-- Opción 14 (ampliación): resuelve la ecuación a·x² + b·x + c = 0
+- Opción 13 (ampliación): resuelve la ecuación a·x² + b·x + c = 0
   reutilizando la solución de la Práctica 1 dentro de una función.
 - Opción 0: mensaje de despedida.
 - Otra opción: aviso de que la opción no está contemplada en el menú.
@@ -47,7 +47,7 @@ float area_triangulo(float base, float altura);
 float longitud_circunferencia(float radio);
 float area_circulo(float radio);
 float volumen_esfera(float radio);
-// Ampliación (opción 14)
+// Ampliación (opción 13)
 void ecuacion_segundo_grado(int a, int b, int c);
 
 int main() {
@@ -56,7 +56,7 @@ int main() {
     int num1 = 0, num2 = 0;        // Datos enteros de las opciones 1 a 7
     float base = 0, altura = 0;    // Medidas del rectángulo y del triángulo (opciones 8 y 9)
     float radio = 0;               // Radio de las opciones 10, 11 y 12
-    int a, b, c;                   // Coeficientes de la ecuación (opción 14)
+    int a, b, c;                   // Coeficientes de la ecuación (opción 13)
 
     activar_acentos(); // Activar los acentos al inicio de main
 
@@ -74,7 +74,7 @@ int main() {
     printf(" *********** 10 LONGITUD DE LA CIRCUNFERENCIA\n");
     printf(" *********** 11 ÁREA DE UN CÍRCULO\n");
     printf(" *********** 12 VOLUMEN DE UNA ESFERA\n");
-    printf(" *********** 14 ECUACIÓN DE SEGUNDO GRADO\n");
+    printf(" *********** 13 ECUACIÓN DE SEGUNDO GRADO\n");
     printf(" *********** 0  SALIR\n");
     printf("\n             INTRODUCE UNA OPCIÓN: ");
     scanf("%d", &opcion);
@@ -199,7 +199,7 @@ int main() {
             }
             break;
 
-        case 14: // Ampliación: ecuación de segundo grado (Práctica 1)
+        case 13: // Ampliación: ecuación de segundo grado (Práctica 1)
             printf("\n=== Resolucion de Ecuacion de Segundo Grado ($ax^2 + bx + c = 0$) ===\n");
             printf("Ingrese el valor de a: ");
             scanf("%d",&a);
