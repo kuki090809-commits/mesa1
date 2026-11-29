@@ -9,7 +9,7 @@ UNA única operación según la opción elegida:
   área de un triángulo, longitud de la circunferencia, área de un círculo
   y volumen de una esfera.
 - Opción 13 (ampliación): resuelve la ecuación a·x² + b·x + c = 0
-  reutilizando la solución de la Práctica 1 dentro de una función.
+  con el código de la Práctica 1 copiado dentro del case 13.
 - Opción 0: mensaje de despedida.
 - Otra opción: aviso de que la opción no está contemplada en el menú.
 Ampliaciones: el divisor no puede ser 0 (opciones 4 y 5), no se calcula
@@ -31,7 +31,6 @@ const float PI = 3.14159;
 // Prototipos (las definiciones están después de main)
 // Funciones auxiliares
 void pausa();
-bool verificar_a(int a);
 void activar_acentos();
 // Funciones aritméticas
 int sumar(int a, int b);
@@ -47,8 +46,6 @@ float area_triangulo(float base, float altura);
 float longitud_circunferencia(float radio);
 float area_circulo(float radio);
 float volumen_esfera(float radio);
-// Ampliación (opción 13)
-void ecuacion_segundo_grado(int a, int b, int c);
 
 int main() {
     // Variables
@@ -56,7 +53,10 @@ int main() {
     int num1 = 0, num2 = 0;        // Datos enteros de las opciones 1 a 7
     float base = 0, altura = 0;    // Medidas del rectángulo y del triángulo (opciones 8 y 9)
     float radio = 0;               // Radio de las opciones 10, 11 y 12
-    int a, b, c;                   // Coeficientes de la ecuación (opción 13)
+    // Variables de la ecuación de segundo grado (opción 13, código de la Práctica 1)
+    int a, b, c;//Coeficientes
+    double x1, x2, discriminante;
+    double parteReal, parteImaginario;
 
     activar_acentos(); // Activar los acentos al inicio de main
 
@@ -199,15 +199,48 @@ int main() {
             }
             break;
 
-        case 13: // Ampliación: ecuación de segundo grado (Práctica 1)
-            printf("\n=== Resolucion de Ecuacion de Segundo Grado ($ax^2 + bx + c = 0$) ===\n");
+        case 13: // Ampliación: ecuación de segundo grado (código de la Práctica 1)
+            //pedir por pantalla datos necesarios
+            printf("=== Resolucion de Ecuacion de Segundo Grado ($ax^2 + bx + c = 0$) ===\n");
             printf("Ingrese el valor de a: ");
             scanf("%d",&a);
             printf("Ingrese el valor de b: ");
             scanf("%d",&b);
             printf("Ingrese el valor de c: ");
             scanf("%d",&c);
-            ecuacion_segundo_grado(a, b, c);
+            // Verificar si es una ecuación de segundo grado
+            if (a == 0) {
+                printf("\nEl coeficiente 'a' no puede ser 0. No es una ecuacion de segundo grado.\n");
+            } else {
+                // Calcular el discriminante: b^2 - 4ac
+                discriminante = (b * b) - (4 * a * c);
+                if(discriminante > 0) {
+                    // Dos soluciones reales distintas
+                    x1=(-b+sqrt(discriminante))/(2*a);
+                    x2=(-b-sqrt(discriminante))/(2*a);
+                    if(x1==0) x1=0;
+                    if(x2==0) x2=0;
+                    printf("\nLa ecuacion tiene dos soluciones reales distintas:\n");
+                    printf ("x1 =%.4f\n", x1);
+                    printf ("x2 =%.4f\n", x2);
+                } else if (discriminante == 0) {
+                    // Una única solución real (raíz doble)
+                    x1 = -b / (2.0 * a);
+                    if (x1==0)x1=0;// Evitar el "cero negativo"
+                    printf("\nLa ecuacion tiene una unica solucion real:\n");
+                    printf("x1 = x2 =%.4f\n",x1);
+                } else {
+                    // Soluciones con números complejos / imaginarios
+                    printf("\nEl discriminante es negativo. La ecuacion no tiene soluciones reales.\n");
+                    //parte real p = −b / (2a) y la parte imaginaria q = √(−Δ) / |2a|.
+                    parteReal=-b/(2.0*a);
+                    parteImaginario=sqrt(-discriminante)/fabs(2.0*a);
+                    if(parteReal==0)parteReal=0;
+                    printf("Dos soluciones complejas conjugadas:\n");
+                    printf("x1=%.4f+%.4f i\n",parteReal,parteImaginario);
+                    printf("x2=%.4f-%.4f i\n",parteReal,parteImaginario);
+                }
+            }
             break;
 
         case 0: // Salir
@@ -221,19 +254,6 @@ int main() {
 
     pausa(); // Pausa antes de terminar para poder leer el resultado
     return 0;
-}
-
-// Comprueba si a vale 0 (en ese caso no es una ecuación de segundo grado)
-bool verificar_a(int a)
-{
-	if (a==0)
-	{
-		printf("\nEl coeficiente 'a' no puede ser 0. No es una ecuacion de segundo grado.");
-		return true;
-	} else
-	{
-		return false;
-	}
 }
 
 // Muestra el mensaje y espera a que el usuario pulse una tecla
@@ -325,48 +345,4 @@ float area_circulo(float radio)
 float volumen_esfera(float radio)
 {
     return (4.0 / 3.0) * PI * radio * radio * radio;
-}
-
-// ----- Ampliación: ecuación de segundo grado (solución de la Práctica 1) -----
-// Recibe los coeficientes a, b y c, y muestra las soluciones indicando su tipo
-void ecuacion_segundo_grado(int a, int b, int c)
-{
-    double x1, x2, discriminante;
-    double parteReal, parteImaginario; // Para las soluciones complejas
-
-    // Verificar si es una ecuación de segundo grado
-    if(verificar_a(a))//if (a == 0)
-    {
-       return; // verificar_a ya muestra el aviso y la pausa se hace al final de main
-    } else {
-        // Calcular el discriminante: b^2 - 4ac
-        discriminante = (b * b) - (4 * a * c);
-
-        if (discriminante > 0) {
-            // Dos soluciones reales distintas
-            x1 = (-b + sqrt(discriminante)) / (2 * a);
-            x2 = (-b - sqrt(discriminante)) / (2 * a);
-            if(x1==0) x1=0; // Evitar el "cero negativo"
-            if(x2==0) x2=0;
-            printf( "\nLa ecuacion tiene dos soluciones reales distintas:\n" );
-            printf ("x1 = %.2f\n", x1);
-            printf ("x2 = %.2f\n", x2);
-        } else if (discriminante == 0) {
-            // Una única solución real (raíz doble)
-            x1 = -b / (2.0 * a);
-            if(x1==0) x1=0; // Evitar el "cero negativo"
-            printf("\nLa ecuacion tiene una unica solucion real:\n");
-            printf("x1 = x2 = %.2f\n",x1);
-        } else {
-            // Soluciones con números complejos / imaginarios
-            printf("\nEl discriminante es negativo. La ecuacion no tiene soluciones reales.\n");
-            // parte real p = -b / (2a) y parte imaginaria q = raíz(-discriminante) / |2a|
-            parteReal = -b / (2.0 * a);
-            parteImaginario = sqrt(-discriminante) / fabs(2.0 * a);
-            if(parteReal==0) parteReal=0; // Evitar el "cero negativo"
-            printf("Dos soluciones complejas conjugadas:\n");
-            printf("x1 = %.2f + %.2f i\n", parteReal, parteImaginario);
-            printf("x2 = %.2f - %.2f i\n", parteReal, parteImaginario);
-        }
-    }
 }
