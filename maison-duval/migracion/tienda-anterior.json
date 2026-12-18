@@ -1,0 +1,315 @@
+{
+  "_nota": "Copia de la tienda anterior (18/12/2026) para pasarla a la tienda nueva. Sin SKU ni referencias de proveedor (repo público): esos datos siguen en la tienda anterior (metacampo proveedor.referencia) y en el Excel interno. Las fotos se copian desde las URL de abajo, que dependen de que la tienda anterior siga existiendo.",
+  "vendor": "MAISON DUVAL",
+  "metafield_definitions": [
+    {"namespace": "custom", "key": "materiales", "name": "Materiales", "type": "multi_line_text_field", "description": "Características y materiales facilitados por el proveedor. Se muestra en la ficha de producto."},
+    {"namespace": "custom", "key": "dimensiones", "name": "Dimensiones", "type": "multi_line_text_field", "description": "Medidas y peso reales del producto."},
+    {"namespace": "custom", "key": "cuidados", "name": "Cuidados", "type": "multi_line_text_field", "description": "Uso y mantenimiento."},
+    {"namespace": "custom", "key": "detalles", "name": "Detalles que marcan la diferencia", "type": "list.single_line_text_field", "description": "Un detalle por línea con el formato: Título | Texto. Solo datos reales del producto."},
+    {"namespace": "custom", "key": "faq", "name": "Preguntas del producto", "type": "list.single_line_text_field", "description": "Una pregunta por línea con el formato: Pregunta | Respuesta."},
+    {"namespace": "custom", "key": "resumen", "name": "Resumen", "type": "single_line_text_field", "description": "Frase corta que aparece bajo el nombre en las tarjetas de producto."}
+  ],
+  "files": [
+    {"filename": "md-hero-avion-nubes.jpg", "alt": "Ala de un avión sobre un mar de nubes con luz cálida de atardecer", "url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/md-hero-avion-nubes.jpg?v=1794839611"},
+    {"filename": "md-cat-equipaje.jpg", "alt": "Maleta clásica de piel marrón sobre fondo claro", "url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/md-cat-equipaje.jpg?v=1794839614"},
+    {"filename": "md-cat-organizacion.jpg", "alt": "Mapa de viaje con bolso de piel, cuaderno y brújula sobre una mesa", "url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/md-cat-organizacion.jpg?v=1794839616"},
+    {"filename": "md-cat-accesorios.jpg", "alt": "Bolso de piel marrón sobre una cama de hotel con cojines", "url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/md-cat-accesorios.jpg?v=1794839612"},
+    {"filename": "md-cat-comodidad.jpg", "alt": "Mujer descansando con antifaz en una habitación de hotel", "url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/md-cat-comodidad.jpg?v=1794839613"},
+    {"filename": "md-cat-tecnologia.jpg", "alt": "Auriculares inalámbricos junto a un cuaderno sobre una mesa blanca", "url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/md-cat-tecnologia.jpg?v=1794839611"},
+    {"filename": "md-sobre-maleta-hotel.jpg", "alt": "Viajero entrando en un hotel con su maleta de cabina", "url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/md-sobre-maleta-hotel.jpg?v=1794839613"},
+    {"filename": "md-sobre-cafe-hotel.jpg", "alt": "Mujer tomando un café por la mañana en la habitación de un hotel", "url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/md-sobre-cafe-hotel.jpg?v=1794839614"},
+    {"filename": "md-sobre-mediterraneo.jpg", "alt": "Rincón mediterráneo con una vasija de terracota y plantas", "url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/md-sobre-mediterraneo.jpg?v=1794839612"},
+    {"filename": "md-sobre-aeropuerto.jpg", "alt": "Terminal de aeropuerto luminosa con techo curvo", "url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/md-sobre-aeropuerto.jpg?v=1794839613"},
+    {"filename": "md-contacto-preparando-viaje.jpg", "alt": "Mapa, billetes y un avión de juguete preparados para un viaje", "url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/md-contacto-preparando-viaje.jpg?v=1794839615"},
+    {"filename": "md-banner-atardecer.jpg", "alt": "Ciudad junto al río al atardecer, con tejados cálidos y luz dorada", "url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/md-banner-atardecer.jpg?v=1794841501"},
+    {"filename": "md-cat-necessaires.jpg", "alt": "Brochas de maquillaje saliendo de un neceser de lino color crema", "url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/md-cat-necessaires.jpg?v=1794906432"},
+    {"filename": "md-cat-travel-care.jpg", "alt": "Dos cepillos de dientes de madera sobre un fondo claro", "url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/md-cat-travel-care.jpg?v=1794906433"}
+  ],
+  "pages": [
+    {"handle": "aviso-legal", "title": "Aviso legal", "templateSuffix": null, "body_file": "contenido/aviso-legal.html"},
+    {"handle": "politica-de-privacidad", "title": "Política de privacidad", "templateSuffix": null, "body_file": "contenido/politica-de-privacidad.html"},
+    {"handle": "politica-de-cookies", "title": "Política de cookies", "templateSuffix": null, "body_file": "contenido/politica-de-cookies.html"},
+    {"handle": "condiciones-generales-de-contratacion", "title": "Condiciones generales de contratación", "templateSuffix": null, "body_file": "contenido/condiciones-generales-de-contratacion.html"},
+    {"handle": "politica-de-envios", "title": "Política de envíos", "templateSuffix": null, "body_file": "contenido/politica-de-envios.html"},
+    {"handle": "politica-de-devoluciones-y-reembolsos", "title": "Política de devoluciones y reembolsos", "templateSuffix": null, "body_file": "contenido/politica-de-devoluciones-y-reembolsos.html"},
+    {"handle": "informacion-sobre-el-desistimiento", "title": "Información sobre el desistimiento", "templateSuffix": null, "body_file": "contenido/informacion-sobre-el-desistimiento.html"},
+    {"handle": "formulario-de-desistimiento", "title": "Formulario de desistimiento", "templateSuffix": null, "body_file": "contenido/formulario-de-desistimiento.html"},
+    {"handle": "preguntas-frecuentes", "title": "Preguntas frecuentes", "templateSuffix": "faq", "body_file": "contenido/preguntas-frecuentes.html"},
+    {"handle": "sobre-nosotros", "title": "Sobre nosotros", "templateSuffix": "sobre-nosotros", "body": "<p>MAISON DUVAL nace de la idea de que viajar no consiste únicamente en llegar a un destino, sino también en disfrutar de cada pequeño detalle del camino.</p><p>Queremos reunir productos funcionales, bonitos y cuidadosamente seleccionados que acompañen a las personas en sus viajes.</p>"},
+    {"handle": "contacto", "title": "Contacto", "templateSuffix": "contacto", "body": "<p>Cuéntanos en qué podemos ayudarte. Te responderemos por correo electrónico.</p>"}
+  ],
+  "collections": [
+    {"handle": "imprescindibles", "title": "Imprescindibles", "rule": {"tag": "imprescindible"}, "sortOrder": "MOST_RELEVANT", "descriptionHtml": "<p>Nuestra selección de esenciales de viaje.</p>", "seo": {"title": "Imprescindibles de viaje | MAISON DUVAL", "description": "Nuestra selección de esenciales para viajar ligero."}, "image": null},
+    {"handle": "luggage", "title": "Luggage", "rule": {"tag": "luggage"}, "sortOrder": "MOST_RELEVANT", "descriptionHtml": "<p>Maletas y bolsas de viaje de líneas serenas, para cada tipo de travesía.</p>", "seo": {"title": "Luggage · Maletas y bolsas de viaje | MAISON DUVAL", "description": "Maletas, trolleys y bolsas de viaje de MAISON DUVAL: líneas serenas y tonos neutros para cada tipo de viaje."}, "image": {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/collections/md-cat-equipaje.jpg?v=1794906433", "alt": "Maleta clásica de piel marrón sobre fondo claro"}},
+    {"handle": "travel-organizers", "title": "Travel Organizers", "rule": {"tag": "travel-organizers"}, "sortOrder": "MOST_RELEVANT", "descriptionHtml": "<p>Organizadores para que cada cosa tenga su lugar en la maleta.</p>", "seo": {"title": "Travel Organizers · Organizadores de viaje | MAISON DUVAL", "description": "Organizadores de maleta y de cables para viajar con todo en orden. Descubre los Travel Organizers de MAISON DUVAL."}, "image": {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/collections/md-cat-organizacion.jpg?v=1794906436", "alt": "Mapa de viaje con bolso de piel, cuaderno y brújula sobre una mesa"}},
+    {"handle": "necessaires", "title": "Nécessaires", "rule": {"tag": "necessaires"}, "sortOrder": "MOST_RELEVANT", "descriptionHtml": "<p>Neceseres para llevar tu rutina contigo, siempre en orden.</p>", "seo": {"title": "Nécessaires · Neceseres de viaje | MAISON DUVAL", "description": "Neceseres de viaje de MAISON DUVAL en tonos beige y marfil para llevar tu rutina siempre en orden."}, "image": {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/collections/a-group-of-paint-brushes-spill-out-of-a-cream-linen-bag.jpg?v=1794906438", "alt": "Brochas de maquillaje saliendo de un neceser de lino color crema"}},
+    {"handle": "travel-care", "title": "Travel Care", "rule": {"tag": "travel-care"}, "sortOrder": "MOST_RELEVANT", "descriptionHtml": "<p>Esenciales de cuidado personal pensados para viajar.</p>", "seo": {"title": "Travel Care · Cuidado personal de viaje | MAISON DUVAL", "description": "Esenciales de higiene y cuidado personal para viajar, con la estética serena de MAISON DUVAL."}, "image": {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/collections/black-and-white-wooden-toothbrushes-in-a-glass-cup.jpg?v=1794906439", "alt": "Dos cepillos de dientes de madera sobre un fondo claro"}},
+    {"handle": "accessories", "title": "Accessories", "rule": {"tag": "accessories"}, "sortOrder": "MOST_RELEVANT", "descriptionHtml": "<p>Pequeños accesorios que hacen el viaje más fácil.</p>", "seo": {"title": "Accessories · Accesorios de viaje | MAISON DUVAL", "description": "Accesorios de viaje de MAISON DUVAL: pequeños esenciales que hacen cada trayecto más sencillo."}, "image": {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/collections/md-cat-accesorios.jpg?v=1794906442", "alt": "Bolso de piel marrón sobre una cama de hotel con cojines"}},
+    {"handle": "the-travel-collection", "title": "The Travel Collection", "rule": {"vendor": "MAISON DUVAL"}, "sortOrder": "MANUAL", "templateSuffix": "catalogo", "descriptionHtml": "<p>Todo lo que necesitas para viajar con calma, orden y estilo.</p>", "seo": {"title": "The Travel Collection | MAISON DUVAL", "description": "Todo lo que necesitas para viajar con calma, orden y estilo: maletas, organizadores, neceseres y accesorios de viaje MAISON DUVAL."}, "image": {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/collections/md-sobre-maleta-hotel.jpg?v=1794906444", "alt": "Viajero entrando en un hotel con su maleta de cabina"}}
+  ],
+  "menus": [
+    {"handle": "main-menu", "title": "Menú principal", "items": [
+      {"title": "Inicio", "type": "FRONTPAGE", "url": "/"},
+      {"title": "Tienda", "type": "COLLECTION", "ref": "the-travel-collection", "items": [
+        {"title": "Luggage", "type": "COLLECTION", "ref": "luggage"},
+        {"title": "Travel Organizers", "type": "COLLECTION", "ref": "travel-organizers"},
+        {"title": "Nécessaires", "type": "COLLECTION", "ref": "necessaires"},
+        {"title": "Travel Care", "type": "COLLECTION", "ref": "travel-care"},
+        {"title": "Accessories", "type": "COLLECTION", "ref": "accessories"},
+        {"title": "The Travel Collection", "type": "COLLECTION", "ref": "the-travel-collection"}
+      ]},
+      {"title": "Imprescindibles", "type": "COLLECTION", "ref": "imprescindibles"},
+      {"title": "Sobre nosotros", "type": "PAGE", "ref": "sobre-nosotros"},
+      {"title": "Contacto", "type": "PAGE", "ref": "contacto"}
+    ]},
+    {"handle": "atencion-al-cliente", "title": "Atención al cliente", "items": [
+      {"title": "Preguntas frecuentes", "type": "PAGE", "ref": "preguntas-frecuentes"},
+      {"title": "Envíos", "type": "PAGE", "ref": "politica-de-envios"},
+      {"title": "Devoluciones y reembolsos", "type": "PAGE", "ref": "politica-de-devoluciones-y-reembolsos"},
+      {"title": "Derecho de desistimiento", "type": "PAGE", "ref": "informacion-sobre-el-desistimiento"},
+      {"title": "Contacto", "type": "PAGE", "ref": "contacto"}
+    ]},
+    {"handle": "maison", "title": "Maison", "items": [
+      {"title": "Sobre nosotros", "type": "PAGE", "ref": "sobre-nosotros"},
+      {"title": "The Travel Collection", "type": "COLLECTION", "ref": "the-travel-collection"},
+      {"title": "Imprescindibles", "type": "COLLECTION", "ref": "imprescindibles"},
+      {"title": "Buscar", "type": "SEARCH", "url": "/search"}
+    ]},
+    {"handle": "legal", "title": "Legal", "items": [
+      {"title": "Aviso legal", "type": "PAGE", "ref": "aviso-legal"},
+      {"title": "Política de privacidad", "type": "PAGE", "ref": "politica-de-privacidad"},
+      {"title": "Política de cookies", "type": "PAGE", "ref": "politica-de-cookies"},
+      {"title": "Condiciones generales", "type": "PAGE", "ref": "condiciones-generales-de-contratacion"},
+      {"title": "Formulario de desistimiento", "type": "PAGE", "ref": "formulario-de-desistimiento"}
+    ]}
+  ],
+  "products": [
+    {
+      "handle": "necessaire-double", "title": "Nécessaire Double", "status": "ACTIVE", "productType": "Nécessaires",
+      "tags": ["cj-localizado", "confirmar-variante", "imprescindible", "necessaires", "pendiente-verificar"],
+      "seo": {"title": "Nécessaire Double | MAISON DUVAL", "description": "Neceser de viaje de doble compartimento en beige para cosméticos, maquillaje e higiene. Orden y estética atemporal para cada escapada."},
+      "descriptionHtml": "<p>Cada viaje merece empezar con orden. El Nécessaire Double reúne dos compartimentos con cremallera y un frontal transparente para ver de un vistazo cosméticos, maquillaje y artículos de higiene, en un beige sereno y atemporal.</p><p>Todo lo que necesitas, siempre en su sitio: del baño del hotel a tu maleta.</p><h3>Lo que lo hace especial</h3><ul>\n<li>Dos compartimentos, cada uno con su cremallera.</li>\n<li>Frontal transparente: encuentras lo que buscas sin sacarlo todo.</li>\n<li>Un diseño minimalista en beige que acompaña a cualquier equipaje.</li>\n</ul>",
+      "options": [{"name": "Color", "values": ["Beige"]}],
+      "media": [
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/6e061f75-975f-4724-a421-961447dfa6fd.jpg?v=1794909481", "alt": "Nécessaire Double en beige con frontal transparente y dos cremalleras"},
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/cde146d5-7ddc-42f5-be66-3b4ca6a65a16.jpg?v=1794909481", "alt": "Nécessaire Double beige de frente, con frontal transparente"}
+      ],
+      "variants": [{"options": ["Beige"], "price": "39.00", "grams": 400, "image": null}],
+      "metafields": {
+        "resumen": "Neceser de doble compartimento para tu rutina de viaje.",
+        "materiales": "Exterior de similpiel (PU) con frontal de plástico transparente.",
+        "detalles": ["Doble compartimento | Dos espacios con cremallera para organizar tu rutina de viaje.", "Frontal transparente | Ves lo que llevas sin tener que abrirlo todo.", "Beige atemporal | Un tono neutro y sereno, fiel al estilo de la casa."]
+      }
+    },
+    {
+      "handle": "mini-vanity", "title": "Mini Vanity", "status": "DRAFT", "productType": "Nécessaires",
+      "tags": ["cj-localizado", "necessaires", "pendiente-verificar", "revisar-marca-proveedor", "sin-fotos-reales"],
+      "seo": {"title": "Mini Vanity | MAISON DUVAL", "description": "Neceser compacto color marfil para escapadas y viajes cortos. Lo esencial de tu rutina, en un formato sencillo y elegante."},
+      "descriptionHtml": "<p>Para los viajes que empiezan con una bolsa ligera. El Mini Vanity guarda lo esencial de tu rutina en un formato compacto, con líneas sencillas y un color marfil luminoso.</p><p>Ideal para escapadas de fin de semana y viajes cortos.</p><h3>Lo que lo hace especial</h3><ul>\n<li>Formato compacto para lo imprescindible.</li>\n<li>Color marfil, sencillo y elegante.</li>\n<li>Pensado para escapadas y viajes cortos.</li>\n</ul>",
+      "options": [{"name": "Color", "values": ["Marfil"]}],
+      "media": [],
+      "variants": [{"options": ["Marfil"], "price": "24.00", "grams": 210, "image": null}],
+      "metafields": {
+        "resumen": "Neceser compacto en marfil para escapadas cortas.",
+        "dimensiones": "21 × 8 × 19 cm (medidas aproximadas).",
+        "materiales": "Similpiel (PU).",
+        "detalles": ["Formato compacto | Unos 21 × 8 × 19 cm: lo justo para lo esencial.", "Marfil luminoso | Un color claro y sencillo que combina con todo."]
+      }
+    },
+    {
+      "handle": "travel-pouch", "title": "Travel Pouch", "status": "ACTIVE", "productType": "Nécessaires",
+      "tags": ["cj-localizado", "necessaires", "pendiente-verificar"],
+      "seo": {"title": "Travel Pouch | MAISON DUVAL", "description": "Neceser de viaje cilíndrico en beige para productos de cuidado personal. Compacto, sencillo y fácil de llevar en la maleta."},
+      "descriptionHtml": "<p>Una forma cilíndrica, compacta y fácil de colocar en la maleta. El Travel Pouch reúne tus productos de cuidado personal en un beige suave, con un asa de tejido en azul claro que le da un toque fresco.</p><h3>Lo que lo hace especial</h3><ul>\n<li>Forma cilíndrica y compacta.</li>\n<li>Para tus productos de cuidado personal.</li>\n<li>Beige suave con asa en azul claro.</li>\n</ul>",
+      "options": [{"name": "Color", "values": ["Beige"]}],
+      "media": [
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/85fae4e1-92d8-4dc3-8001-b7aa2f6da283.jpg?v=1794909481", "alt": "Travel Pouch cilíndrico en beige con asa de tejido azul claro"}
+      ],
+      "variants": [{"options": ["Beige"], "price": "22.00", "grams": 170, "image": null}],
+      "metafields": {
+        "resumen": "Neceser cilíndrico en beige para tus productos de cuidado.",
+        "dimensiones": "20 × 13 × 13 cm (medidas aproximadas).",
+        "materiales": "Similpiel (PU).",
+        "detalles": ["Forma cilíndrica | Compacta y fácil de colocar entre la ropa.", "Asa de tejido | En azul claro, cómoda para llevarlo en la mano."]
+      }
+    },
+    {
+      "handle": "packing-cubes-set-8-piezas", "title": "Packing Cubes Set (8 piezas)", "status": "ACTIVE", "productType": "Travel Organizers",
+      "tags": ["cj-localizado", "imprescindible", "pendiente-verificar", "revisar-marca-proveedor", "travel-organizers"],
+      "seo": {"title": "Packing Cubes Set (8 piezas) | MAISON DUVAL", "description": "Juego de 8 organizadores de maleta para separar ropa, accesorios y objetos personales. Viaja con la maleta siempre en orden."},
+      "descriptionHtml": "<p>Hacer la maleta también puede ser un pequeño ritual. Este juego de ocho organizadores te ayuda a separar ropa, accesorios y objetos personales para que cada cosa tenga su lugar.</p><p>Abre la maleta y encuentra lo que buscas sin tener que deshacerla.</p><h3>Lo que lo hace especial</h3><ul>\n<li>Juego completo de 8 organizadores de equipaje.</li>\n<li>Separa ropa, accesorios y objetos personales.</li>\n<li>Mantén la maleta ordenada durante todo el viaje.</li>\n</ul>",
+      "options": [{"name": "Color", "values": ["Beige", "Gris", "Negro"]}],
+      "media": [
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/1619485903044.jpg?v=1794909482", "alt": "Packing Cubes Set de 8 piezas en beige"},
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/1619485903037.jpg?v=1794909482", "alt": "Packing Cubes Set de 8 piezas en gris"},
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/1619485903393.jpg?v=1794909482", "alt": "Packing Cubes Set de 8 piezas en negro"}
+      ],
+      "variants": [
+        {"options": ["Beige"], "price": "39.00", "grams": 480, "image": 0},
+        {"options": ["Gris"], "price": "39.00", "grams": 480, "image": 1},
+        {"options": ["Negro"], "price": "39.00", "grams": 480, "image": 2}
+      ],
+      "metafields": {
+        "resumen": "Ocho organizadores para una maleta siempre en orden.",
+        "materiales": "Tejido de nailon.",
+        "dimensiones": "Organizadores: 40 × 30 × 12 cm, 30 × 28 × 12 cm, 30 × 20 × 12 cm y 28 × 20 × 12 cm.\nBolsa de cordón: 36 × 27 cm.\nBolsa para zapatos: 36 × 21 cm.\nFunda plana: 27 × 12 cm.\nNeceser de rejilla: 26 × 15 × 9 cm.",
+        "detalles": ["Ocho piezas | Un juego completo para organizar todo tu equipaje.", "Cada cosa en su sitio | Ropa, accesorios y objetos personales, siempre separados."]
+      }
+    },
+    {
+      "handle": "packing-cubes-set-6-piezas", "title": "Packing Cubes Set (6 piezas)", "status": "DRAFT", "productType": "Travel Organizers",
+      "tags": ["cj-localizado", "no-encaja-marca", "pendiente-verificar", "sin-fotos-reales", "travel-organizers"],
+      "seo": {"title": "Packing Cubes Set (6 piezas) | MAISON DUVAL", "description": "Juego de 6 organizadores de viaje ligeros y funcionales. Separa tu ropa y mantén la maleta en orden durante todo el viaje."},
+      "descriptionHtml": "<p>Seis organizadores ligeros y funcionales para separar tu ropa por prendas, por días o por viajeros, y mantener la maleta en orden de principio a fin.</p><h3>Lo que lo hace especial</h3><ul>\n<li>Juego de 6 organizadores de viaje.</li>\n<li>Diseño ligero y funcional.</li>\n<li>Organiza por prendas, por días o por viajeros.</li>\n</ul>",
+      "options": [{"name": "Title", "values": ["Default Title"]}],
+      "media": [],
+      "variants": [{"options": ["Default Title"], "price": "29.00", "grams": 0, "image": null}],
+      "metafields": {
+        "resumen": "Seis organizadores ligeros para viajar con orden.",
+        "materiales": "Tejido Oxford.",
+        "detalles": ["Seis piezas | Organiza tu equipaje por prendas, por días o por viajeros."]
+      }
+    },
+    {
+      "handle": "cable-organizer", "title": "Cable Organizer", "status": "ACTIVE", "productType": "Travel Organizers",
+      "tags": ["accessories", "cj-localizado", "imprescindible", "pendiente-verificar", "travel-organizers"],
+      "seo": {"title": "Cable Organizer | MAISON DUVAL", "description": "Organizador de viaje para cables, cargadores y pequeños accesorios electrónicos. Todo en un solo lugar, ordenado y a mano."},
+      "descriptionHtml": "<p>Cables, cargadores y pequeños accesorios electrónicos suelen ser lo primero que se pierde en un viaje. El Cable Organizer los reúne en un solo lugar, con doble cremallera, bolsillos de malla y separadores ajustables, para que viajen contigo ordenados y a mano.</p><h3>Lo que lo hace especial</h3><ul>\n<li>Bolsillos de malla y cintas elásticas para cables, auriculares y tarjetas.</li>\n<li>Separadores acolchados que puedes colocar a tu medida.</li>\n<li>Doble cremallera y asa para llevarlo con comodidad.</li>\n</ul>",
+      "options": [{"name": "Color", "values": ["Gris", "Negro"]}],
+      "media": [
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/6af4dd49-fb5c-4e06-8b1c-e6809c3a963d.jpg?v=1794909483", "alt": "Cable Organizer gris abierto con cables y cargadores ordenados"},
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/90a81314-7a9e-4874-a57f-ae7fb6cb13c4.jpg?v=1794909483", "alt": "Cable Organizer negro abierto con cables y cargadores ordenados"}
+      ],
+      "variants": [
+        {"options": ["Gris"], "price": "39.00", "grams": 190, "image": 0},
+        {"options": ["Negro"], "price": "39.00", "grams": 190, "image": 1}
+      ],
+      "metafields": {
+        "resumen": "Cables, cargadores y pequeños accesorios, en un solo lugar.",
+        "materiales": "Tejido catiónico.",
+        "dimensiones": "Aprox. 24 × 18 × 10 cm.",
+        "detalles": ["Doble cremallera | Se abre en ambos sentidos para llegar a todo con facilidad.", "Malla y elásticos | Cinco bolsillos de malla y cinco cintas elásticas para cada cable.", "Separadores ajustables | Divisores acolchados que colocas a tu medida."]
+      }
+    },
+    {
+      "handle": "signature-luggage-set", "title": "Signature Luggage Set", "status": "DRAFT", "productType": "Luggage",
+      "tags": ["cj-localizado", "imprescindible", "luggage", "pendiente-verificar", "revisar-medidas-cabina", "revisar-precio"],
+      "seo": {"title": "Signature Luggage Set | MAISON DUVAL", "description": "Juego de tres maletas rígidas en topo champán: 20, 24 y 28 pulgadas, cuatro ruedas de 360° y candado de combinación integrado."},
+      "descriptionHtml": "<p>Tres maletas coordinadas en un topo champán sereno, para que cada viaje —una escapada, una semana o una gran travesía— empiece con la pieza adecuada.</p><h3>Lo que lo hace especial</h3><ul>\n<li>Juego de 3 maletas: 20\", 24\" y 28\".</li>\n<li>Carcasa rígida de polipropileno con relieve.</li>\n<li>Cuatro ruedas giratorias de 360° en cada maleta.</li>\n<li>Candado de combinación integrado en el lateral.</li>\n</ul>",
+      "options": [{"name": "Color", "values": ["Topo champán"]}],
+      "media": [
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/57c50c09-54cd-41b9-9617-cf34deb1470a.jpg?v=1794915177", "alt": "Signature Luggage Set: tres maletas rígidas en topo champán de 28, 24 y 20 pulgadas"},
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/9ea0e9a1-568b-4b2c-8553-b2175aaee38f.jpg?v=1794915177", "alt": "Medidas y capacidad de las tres maletas del Signature Luggage Set"}
+      ],
+      "variants": [{"options": ["Topo champán"], "price": "549.00", "grams": 11000, "image": 0}],
+      "metafields": {
+        "resumen": "Juego de tres maletas rígidas en topo champán.",
+        "materiales": "Carcasa de polipropileno (PP).",
+        "dimensiones": "28\": 76 × 48 × 29 cm · 96 L\n24\": 66 × 44 × 26 cm · 56 L\n20\": 56 × 36 × 22 cm · 26 L\nPeso del juego: 9,8 kg (datos del proveedor).",
+        "detalles": ["Tres tamaños | 28\", 24\" y 20\": para dos semanas, una semana o una escapada.", "Ruedas de 360° | Cuatro ruedas giratorias en cada maleta.", "Candado de combinación | Integrado en el lateral para cerrar la cremallera.", "Asas | Asa telescópica con bloqueo y asas superior y lateral."]
+      }
+    },
+    {
+      "handle": "aluminium-trolley", "title": "Aluminium Trolley", "status": "DRAFT", "productType": "Luggage",
+      "tags": ["cj-localizado", "luggage", "pendiente-verificar", "revisar-medidas-cabina"],
+      "seo": {"title": "Aluminium Trolley | MAISON DUVAL", "description": "Maleta trolley con estructura de aluminio y magnesio y diseño moderno. Una pieza sobria y contemporánea para quien viaja a menudo."},
+      "descriptionHtml": "<p>Líneas limpias y una estructura metálica de carácter contemporáneo. El Aluminium Trolley está pensado para quien viaja a menudo y busca una maleta sobria y con presencia.</p><h3>Lo que lo hace especial</h3><ul>\n<li>Estructura de aluminio y magnesio.</li>\n<li>Diseño moderno y sobrio.</li>\n<li>Tamaño de 20 pulgadas.</li>\n</ul>",
+      "options": [{"name": "Color", "values": ["Negro", "Plata"]}, {"name": "Tamaño", "values": ["20 pulgadas"]}],
+      "media": [
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/6ee11ec1-4253-43c9-b629-e5034d9fb7d3.jpg?v=1794909483", "alt": "Aluminium Trolley negro"},
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/b0e45394-b66b-4411-9e2e-552c7c803fde.jpg?v=1794909483", "alt": "Aluminium Trolley plateado"}
+      ],
+      "variants": [
+        {"options": ["Negro", "20 pulgadas"], "price": "189.00", "grams": 4900, "image": 0},
+        {"options": ["Plata", "20 pulgadas"], "price": "189.00", "grams": 4900, "image": 1}
+      ],
+      "metafields": {
+        "resumen": "Trolley con estructura de aluminio y magnesio.",
+        "materiales": "Estructura de aleación de aluminio y magnesio.\nForro de poliéster.",
+        "detalles": ["Estructura metálica | Aluminio y magnesio, de líneas limpias y contemporáneas.", "20 pulgadas | Medidas exteriores con ruedas pendientes de confirmar por el proveedor."]
+      }
+    },
+    {
+      "handle": "travel-backpack", "title": "Travel Backpack", "status": "DRAFT", "productType": "Luggage",
+      "tags": ["cj-localizado", "luggage", "medidas-cabina", "pendiente-verificar", "sin-precio"],
+      "seo": {"title": "Travel Backpack | MAISON DUVAL", "description": "Mochila de viaje en dos tallas: S de 40 × 25 × 20 cm para bajo el asiento y L de 45 × 32 × 20 cm para equipaje de mano. En beige o negro."},
+      "descriptionHtml": "<p>Una mochila de viaje pensada para las medidas de equipaje de mano de las aerolíneas. Elige la talla según cómo vueles.</p><h3>Dos tallas</h3><ul>\n<li>\n<strong>S · 40 × 25 × 20 cm.</strong> Como bolso pequeño bajo el asiento: entra en el límite de 40 × 30 × 20 cm de Ryanair, Vueling y Volotea, y en el de 45 × 36 × 20 cm de easyJet. En Iberia y Air Europa viaja como equipaje de mano. Para portátil de hasta 14\".</li>\n<li>\n<strong>L · 45 × 32 × 20 cm.</strong> Bolso bajo el asiento en easyJet y equipaje de mano en el resto. Para portátil de hasta 15,6\".</li>\n</ul><p>Medidas del proveedor, comparadas con los límites publicados por las aerolíneas en noviembre de 2026. Las normas cambian: comprueba siempre las de tu aerolínea antes de volar.</p>",
+      "options": [{"name": "Color", "values": ["Beige", "Negro"]}, {"name": "Talla", "values": ["S (40 × 25 × 20 cm)", "L (45 × 32 × 20 cm)"]}],
+      "media": [
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/ac1ad188-a339-472b-ae4c-f7aca972ce3a.png?v=1794916755", "alt": "Travel Backpack en beige: talla S de 40 × 25 × 20 cm y talla L de 45 × 32 × 20 cm"},
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/8da654f0-f350-4ba7-91b3-a154d6789bc4.png?v=1794916755", "alt": "Travel Backpack en negro: talla S de 40 × 25 × 20 cm y talla L de 45 × 32 × 20 cm"}
+      ],
+      "variants": [
+        {"options": ["Beige", "S (40 × 25 × 20 cm)"], "price": "0.00", "grams": 820, "image": 0},
+        {"options": ["Beige", "L (45 × 32 × 20 cm)"], "price": "0.00", "grams": 870, "image": 0},
+        {"options": ["Negro", "S (40 × 25 × 20 cm)"], "price": "0.00", "grams": 820, "image": 1},
+        {"options": ["Negro", "L (45 × 32 × 20 cm)"], "price": "0.00", "grams": 870, "image": 1}
+      ],
+      "metafields": {
+        "resumen": "Mochila de viaje en dos tallas, a medida del equipaje de mano.",
+        "dimensiones": "Talla S: 40 × 25 × 20 cm\nTalla L: 45 × 32 × 20 cm\n(medidas del proveedor)",
+        "materiales": "EVA, según el proveedor.",
+        "detalles": ["Talla S | 40 × 25 × 20 cm: bolso pequeño bajo el asiento.", "Talla L | 45 × 32 × 20 cm: equipaje de mano.", "Portátil | Hasta 14\" en la S y 15,6\" en la L."]
+      }
+    },
+    {
+      "handle": "foldable-travel-bag", "title": "Foldable Travel Bag", "status": "DRAFT", "productType": "Luggage",
+      "tags": ["accessories", "cj-localizado", "luggage", "no-encaja-marca", "pendiente-verificar", "sin-fotos-reales", "solo-talla-s-cabina"],
+      "seo": {"title": "Foldable Travel Bag | MAISON DUVAL", "description": "Bolsa de viaje plegable para escapadas, viajes cortos y equipaje adicional. Se guarda en poco espacio y se despliega cuando la necesitas."},
+      "descriptionHtml": "<p>Plegada ocupa muy poco; desplegada, te da ese espacio extra para las compras del viaje, una escapada improvisada o el equipaje de vuelta.</p><h3>Lo que lo hace especial</h3><ul>\n<li>Plegable: se guarda en poco espacio.</li>\n<li>Para escapadas, viajes cortos y equipaje adicional.</li>\n<li>Mide 50 × 25 × 20 cm.</li>\n</ul><p>Comprueba siempre las medidas de equipaje de mano de tu aerolínea antes de volar.</p>",
+      "options": [{"name": "Title", "values": ["Default Title"]}],
+      "media": [],
+      "variants": [{"options": ["Default Title"], "price": "29.00", "grams": 600, "image": null}],
+      "metafields": {
+        "resumen": "Bolsa plegable para el equipaje de más.",
+        "dimensiones": "50 × 25 × 20 cm (medidas del proveedor).",
+        "detalles": ["Plegable | Guárdala en la maleta y despliégala cuando necesites más espacio."]
+      }
+    },
+    {
+      "handle": "dental-travel-case", "title": "Dental Travel Case", "status": "DRAFT", "productType": "Travel Care",
+      "tags": ["cj-localizado", "pendiente-verificar", "revisar-logo-proveedor", "sin-precio", "travel-care"],
+      "seo": {"title": "Dental Travel Case | MAISON DUVAL", "description": "Estuche de viaje para el cepillo de dientes, con líneas en relieve y detalles en tono dorado. Compacto y ligero para llevar en el neceser."},
+      "descriptionHtml": "<p>Un estuche alargado para llevar el cepillo de dientes protegido en el neceser o en la maleta. Líneas verticales en relieve y aros en tono dorado le dan un aire cuidado y elegante.</p><h3>Lo que lo hace especial</h3><ul>\n<li>Diseño de dos piezas que encajan entre sí.</li>\n<li>Aros en tono dorado en la tapa, el centro y la base.</li>\n<li>Compacto y ligero para viajar.</li>\n</ul><p>Cepillo no incluido.</p>",
+      "options": [{"name": "Color", "values": ["Blanco", "Verde"]}],
+      "media": [
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/c3d2132a-40da-4679-b28b-03d2627ffb8d.jpg?v=1794912985", "alt": "Dental Travel Case en blanco con aros en tono dorado"},
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/fa268073-36c8-4f34-9928-b8a63addc89f.jpg?v=1794912986", "alt": "Dental Travel Case en blanco y en verde sobre una bandeja en el baño"},
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/967d1ae1-f2ce-49d7-931b-53e8188fb5a7.jpg?v=1794912985", "alt": "Dental Travel Case en verde con aros en tono dorado"}
+      ],
+      "variants": [
+        {"options": ["Blanco"], "price": "0.00", "grams": 140, "image": 0},
+        {"options": ["Verde"], "price": "0.00", "grams": 140, "image": 2}
+      ],
+      "metafields": {
+        "resumen": "Estuche de viaje para el cepillo, con detalles en tono dorado.",
+        "dimensiones": "21 × 8 cm (medidas aproximadas).",
+        "materiales": "Plástico.",
+        "detalles": ["Dos piezas | Las dos mitades encajan y se separan para abrirlo.", "Detalles en tono dorado | Aros en la tapa, el centro y la base."]
+      }
+    },
+    {
+      "handle": "toothbrush-travel-set", "title": "Toothbrush Travel Set", "status": "DRAFT", "productType": "Travel Care",
+      "tags": ["cj-localizado", "pendiente-verificar", "sin-precio", "travel-care"],
+      "seo": {"title": "Toothbrush Travel Set | MAISON DUVAL", "description": "Estuche de viaje para el cepillo y la pasta de dientes que se convierte en vaso. Blanco mate con aro en oro rosa o plata."},
+      "descriptionHtml": "<p>Un estuche de viaje que guarda el cepillo y la pasta de dientes y, al abrirlo, te sirve de vaso para enjuagarte. Blanco mate con un aro en oro rosa o en plata.</p><h3>Lo que lo hace especial</h3><ul>\n<li>Estuche y vaso en una sola pieza de viaje.</li>\n<li>Acabado mate en blanco.</li>\n<li>Aro de cierre en oro rosa o en plata.</li>\n</ul><p>Cepillo y pasta de dientes no incluidos.</p>",
+      "options": [{"name": "Color", "values": ["Oro rosa", "Plata"]}],
+      "media": [
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/864efdec-8a69-4cea-bcc0-78d7984f80f2.jpg?v=1794913006", "alt": "Toothbrush Travel Set blanco con aro en oro rosa"},
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/32743e9e-323d-4abd-a364-8e341052cde4.jpg?v=1794913010", "alt": "Toothbrush Travel Set abierto, con el vaso junto al estuche"},
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/1ac3a944-9f7b-4aea-9d61-8cf5754c8a3b_trans.jpg?v=1794913007", "alt": "Toothbrush Travel Set en oro rosa y sus piezas"},
+        {"url": "https://cdn.shopify.com/s/files/1/0964/3245/6061/files/af7bd34e-e8f0-42aa-8a7b-ccbff648c844_trans.jpg?v=1794913007", "alt": "Toothbrush Travel Set en plata y sus piezas"}
+      ],
+      "variants": [
+        {"options": ["Oro rosa"], "price": "0.00", "grams": 250, "image": 2},
+        {"options": ["Plata"], "price": "0.00", "grams": 250, "image": 3}
+      ],
+      "metafields": {
+        "resumen": "Estuche para el cepillo y la pasta que se convierte en vaso.",
+        "dimensiones": "25 × 8 × 8 cm (medida del paquete según el proveedor).",
+        "materiales": "Plástico.",
+        "detalles": ["Estuche y vaso | Guarda el cepillo y la pasta, y una de sus piezas sirve de vaso para enjuagarte.", "Acabado mate | Blanco, con aro de cierre en oro rosa o en plata."]
+      }
+    }
+  ]
+}

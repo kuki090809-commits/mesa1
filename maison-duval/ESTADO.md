@@ -84,3 +84,11 @@
 - 17/11/2026: el usuario pidió que maletas y mochilas cumplan las medidas de equipaje de mano. Hecho: mochila cambiada por una de dos tallas
   (S 40×25×20, L 45×32×20), Aluminium Trolley sin 22" y en borrador hasta tener medidas con ruedas, Foldable Bag solo talla S, y Signature Set
   marcado (su 20" mide 56×36×22). Pedido a CJ en el ticket. Tabla en PENDIENTES §7. Etiquetas: medidas-cabina, revisar-medidas-cabina, solo-talla-s-cabina.
+
+## Tienda nueva (18/12/2026)
+- El usuario abrió una tienda nueva (admin `9fuwjx-hp`) para sustituir a la anterior. Hay que pasar todo a la nueva.
+- Antes de cambiar, se exportó la tienda anterior a `maison-duval/migracion/tienda-anterior.json` (productos, colecciones,
+  menús, páginas, metacampos y fotos). SIN SKU ni `proveedor.referencia` (repo público): siguen en la tienda anterior y en el Excel interno.
+- El tema del repo (`tema/` y el zip) coincide con el de la tienda anterior (comprobado por checksum y ajustes; los JSON solo cambian de formato).
+- Las fotos se copian desde el CDN de la tienda anterior: NO cerrar la tienda anterior hasta terminar la copia.
+- Pendiente: que el usuario autorice el conector de Shopify en la tienda nueva para poder copiar.
