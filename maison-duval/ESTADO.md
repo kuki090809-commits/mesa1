@@ -86,7 +86,11 @@
   marcado (su 20" mide 56×36×22). Pedido a CJ en el ticket. Tabla en PENDIENTES §7. Etiquetas: medidas-cabina, revisar-medidas-cabina, solo-talla-s-cabina.
 
 ## Tienda nueva (18/12/2026)
-- El usuario abrió una tienda nueva (admin `9fuwjx-hp`) para sustituir a la anterior. Hay que pasar todo a la nueva.
+- **CANCELADO:** el usuario NO quiere MAISON DUVAL en «My Store 5» (`9fuwjx-hp`): allí va a hacer otra tienda distinta.
+  No seguir los pasos de abajo. MAISON DUVAL sigue intacta en la tienda anterior.
+  Ya se había copiado a My Store 5: tema «MAISON DUVAL» (sin publicar), 14 fotos de ambiente, 6 definiciones de metacampos `custom.*`
+  y 3 páginas (aviso-legal, politica-de-privacidad, politica-de-cookies). Pendiente de que el usuario diga si se borran.
+- El usuario abrió una tienda nueva (admin `9fuwjx-hp`). Al principio se pensó que era para sustituir a la anterior.
 - Antes de cambiar, se exportó la tienda anterior a `maison-duval/migracion/tienda-anterior.json` (productos, colecciones,
   menús, páginas, metacampos y fotos). SIN SKU ni `proveedor.referencia` (repo público): siguen en la tienda anterior y en el Excel interno.
 - El tema del repo (`tema/` y el zip) coincide con el de la tienda anterior (comprobado por checksum y ajustes; los JSON solo cambian de formato).
