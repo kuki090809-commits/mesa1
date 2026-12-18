@@ -33,7 +33,22 @@ texto oficial y la documentación del fabricante. Además: seguridad ocular, bat
   no aprobado a 18/12/2026), aduana: derecho de 3 € por categoría de artículo en envíos ≤150 € desde el 01/07/2026 (Reglamento (UE)
   2026/382) + IVA de importación (IOSS: confirmar con CJ).
 - Riesgo comercial: alto. Producto genérico, muy estacional, alternativas a 9 € (Action) y el mismo modelo en AliExpress a 34,79 €.
-- Decisión pendiente del usuario: seguir con este producto (pidiendo muestras) o buscar otro.
+- Descartado por el usuario (18/12/2026): «Buscar otro producto».
+
+## Fase 1 — búsqueda de producto 3 (18/12/2026)
+Criterios: poco riesgo legal (sin electrónica, sin contacto con alimentos, sin cosmética, sin juguetes ni EPI, sin promesas de salud),
+ligero, todo el año, sin tallas de ropa, con referencia premium real en el mercado.
+- Candidata recomendada: funda de almohada de seda de morera (22 momme según el proveedor; SIN VERIFICAR).
+  Referencias en España: LILYSILK ~60 €, Drowsy 59–79 €, Slip 112 € (Sephora). Peso ~100–120 g, envío desde China 4–8 días.
+  Proveedores CJ revisados: CJYD2044363 (50×70, 51×76, 65×65, opción caja), CJYD2890611 (48×74, 51×66, 51×76, 51×91),
+  CJYD2755019 (dice «OEKO Certification»: certificado sin ver), CJYD3783867 (set funda + antifaz + coletero en caja; stock sin confirmar).
+  Descartados: CJJT1909334 (se llama «Silk» pero es poliéster/PU), CJJT1081896 (ficha incoherente), CJYD3583326 (título 22 momme,
+  variantes 19 momme), CJNS3580093 (fotos con documentos de identidad chinos).
+- Medidas en España: lo habitual son 45×75, 50×75, 50×70, 40×70 y fundas largas 45×110/135/155. CJ no tiene las largas.
+- Antes de decidir: muestras de 2–3 proveedores, análisis de composición y gramaje en laboratorio, fabricante con dirección,
+  etiqueta en español, certificado OEKO-TEX si se quiere mencionar. Sin promesas de piel o pelo.
+- Otras revisadas y peor valoradas: antifaz de seda (precio bajo, mejor como complemento), tarjetero de piel (muy genérico),
+  soporte de portátil de aluminio (envío caro).
 
 ## Restos de MAISON DUVAL en esta tienda (pendiente de que el usuario diga si se borran)
 Tema «MAISON DUVAL» sin publicar, 14 fotos md-*, 6 definiciones custom.*, páginas aviso-legal, politica-de-privacidad y politica-de-cookies.
