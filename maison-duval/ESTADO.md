@@ -91,4 +91,14 @@
   menús, páginas, metacampos y fotos). SIN SKU ni `proveedor.referencia` (repo público): siguen en la tienda anterior y en el Excel interno.
 - El tema del repo (`tema/` y el zip) coincide con el de la tienda anterior (comprobado por checksum y ajustes; los JSON solo cambian de formato).
 - Las fotos se copian desde el CDN de la tienda anterior: NO cerrar la tienda anterior hasta terminar la copia.
-- Pendiente: que el usuario autorice el conector de Shopify en la tienda nueva para poder copiar.
+- 18/12/2026: el usuario conectó la tienda nueva en claude.ai, pero esta sesión no la ve (los conectores se leen al empezar la sesión).
+  Hay que seguir en una sesión NUEVA. Pasos, en este orden:
+  1. Comprobar con `store_info` que la tienda conectada es la nueva.
+  2. Fotos de ambiente (`files` del JSON) con `fileCreate` desde su URL y el MISMO nombre de archivo (el tema las usa por nombre: shopify://shop_images/...).
+  3. Definiciones de metacampos `custom.*`.
+  4. Tema: `themeCreate` desde raw.githubusercontent.com/kuki090809-commits/mesa1/<SHA>/maison-duval/maison-duval-tema.zip. SIN publicar.
+  5. Páginas (cuerpo en `contenido/*.html`; plantillas faq, sobre-nosotros y contacto) y colecciones por etiqueta o marca (`sources`), publicadas en la tienda online.
+  6. Productos con `productSet` (fotos por URL, variantes, pesos, metacampos y estado igual que en el JSON). SKU y `proveedor.referencia`:
+     del archivo privado `privado-skus.json` que se entregó al usuario por el chat, del Excel interno o del ticket de CJ (no están en el repo).
+  7. Menús (main-menu, atencion-al-cliente, maison, legal) con los ID nuevos de páginas y colecciones.
+  8. Ajustes de la tienda: idioma español, moneda EUR, zona horaria Europe/Madrid (la anterior tenía America/New_York por error).
