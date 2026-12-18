@@ -5,7 +5,7 @@ Marca premium de e-commerce/dropshipping para un único producto, mercado Españ
 2 marca, 3 estructura, 4 desarrollo, 5 textos, 6 legal, 7 configuración, 8 auditoría). Reglas: no inventar características,
 certificaciones, reseñas, datos del vendedor ni plazos; campos [PENDIENTE DE COMPLETAR]; nada de ofertas o escasez falsas.
 
-## Fase 1 — producto analizado
+## Fase 1 — producto 1 (descartado por ahora)
 - AliExpress artículo 1005012582550490: «Máscara facial y de cuello LED, 7 colores, fotón, luz roja, silicona, para el hogar, unisex».
 - Datos visibles en sus fotos: mascarilla 27×19 cm, cuello 9,3×23 cm, 70 LED/210 chips (cara) + 33/99 (cuello), batería 1200 mAh,
   carga 3–4 h, 7 colores, 5 intensidades. Caja: mascarilla, cuello, mando, cable USB, 2 protectores de ojos, 2 soportes en U, manual.
@@ -17,6 +17,23 @@ Riesgo regulatorio alto: las mascarillas LED de rejuvenecimiento cutáneo parece
 (producto sin finalidad médica), clase IIb según el Reglamento de Ejecución 2022/2347 → organismo notificado. PENDIENTE de confirmar con el
 texto oficial y la documentación del fabricante. Además: seguridad ocular, batería (Reglamento 2023/1542, art. 11 desde 18/02/2027), RAEE
 (RII-AEE), publicidad sanitaria (RD 1907/1996), GPSR. Decisión pendiente del usuario: pedir documentación al proveedor o cambiar de producto.
+
+## Fase 1 — producto 2: manta larga con capucha (18/12/2026)
+- AliExpress artículo 1005007348228515: «Mantas extra largas… manta con capucha de franela… con mangas completas». Talla única
+  «Adult Long»: largo 140 cm, «Waist» 160 cm (tabla del vendedor, ±1–3 cm). Capucha forrada de borreguito blanco, bolsillo canguro
+  con forma de manzana y bordado de hoja. Colores en fotos: gris oscuro, morado, rosa, camel, gris, verde.
+- Fotos: 6 fotos de estudio con modelo, fondo blanco, delante y detrás. Parecen reales (no generadas), pero son del proveedor.
+- No disponible: composición en %, gramaje, peso, cuidados, fabricante, vendedor, valoraciones.
+- CJ: CJWY3561556 parece del mismo fabricante (misma modelo y estudio, mismo bolsillo bordado, 140 cm, tejido «double-sided fleece»),
+  pero solo en estampado de leopardo. Versión lisa no encontrada en CJ → pedir «sourcing». Stock solo en China; envío a ES 4–15 días.
+  Costes: en el chat, no en el repo.
+- Riesgo regulatorio: bajo/medio (no lleva marcado CE). Obligaciones: etiquetado textil (RD 928/1987 y Reglamento 1007/2011: composición
+  en español en la etiqueta y en la ficha antes de la compra), GPSR (fabricante y persona responsable en la UE, avisos de seguridad),
+  REACH (colorantes azoicos: pedir informe), aviso de inflamabilidad, envases (RD 1055/2022, por verificar), RAP textil (proyecto de RD,
+  no aprobado a 18/12/2026), aduana: derecho de 3 € por categoría de artículo en envíos ≤150 € desde el 01/07/2026 (Reglamento (UE)
+  2026/382) + IVA de importación (IOSS: confirmar con CJ).
+- Riesgo comercial: alto. Producto genérico, muy estacional, alternativas a 9 € (Action) y el mismo modelo en AliExpress a 34,79 €.
+- Decisión pendiente del usuario: seguir con este producto (pidiendo muestras) o buscar otro.
 
 ## Restos de MAISON DUVAL en esta tienda (pendiente de que el usuario diga si se borran)
 Tema «MAISON DUVAL» sin publicar, 14 fotos md-*, 6 definiciones custom.*, páginas aviso-legal, politica-de-privacidad y politica-de-cookies.
