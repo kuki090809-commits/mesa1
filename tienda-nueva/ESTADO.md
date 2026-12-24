@@ -10,7 +10,7 @@ certificaciones, reseñas, datos del vendedor ni plazos; campos [PENDIENTE DE CO
 - Datos visibles en sus fotos: mascarilla 27×19 cm, cuello 9,3×23 cm, 70 LED/210 chips (cara) + 33/99 (cuello), batería 1200 mAh,
   carga 3–4 h, 7 colores, 5 intensidades. Caja: mascarilla, cuello, mando, cable USB, 2 protectores de ojos, 2 soportes en U, manual.
 - No leído (AliExpress lo carga aparte): especificaciones, variantes, vendedor, valoraciones. Faltan nm, mW/cm², peso, fabricante, certificados.
-- Equivalente en CJ: CJMB3038212 (sin confirmar que sea idéntico). Stock solo en China. Costes: en el chat, no en el repo.
+- Hay un equivalente en CJ (sin confirmar que sea idéntico; referencia en el chat). Stock solo en China. Costes: en el chat, no en el repo.
 
 ## Conclusión de la fase 1
 Riesgo regulatorio alto: las mascarillas LED de rejuvenecimiento cutáneo parecen entrar en el anexo XVI (grupo 5) del Reglamento (UE) 2017/745
@@ -24,7 +24,7 @@ texto oficial y la documentación del fabricante. Además: seguridad ocular, bat
   con forma de manzana y bordado de hoja. Colores en fotos: gris oscuro, morado, rosa, camel, gris, verde.
 - Fotos: 6 fotos de estudio con modelo, fondo blanco, delante y detrás. Parecen reales (no generadas), pero son del proveedor.
 - No disponible: composición en %, gramaje, peso, cuidados, fabricante, vendedor, valoraciones.
-- CJ: CJWY3561556 parece del mismo fabricante (misma modelo y estudio, mismo bolsillo bordado, 140 cm, tejido «double-sided fleece»),
+- CJ: hay una ficha que parece del mismo fabricante (referencia en el chat) (misma modelo y estudio, mismo bolsillo bordado, 140 cm, tejido «double-sided fleece»),
   pero solo en estampado de leopardo. Versión lisa no encontrada en CJ → pedir «sourcing». Stock solo en China; envío a ES 4–15 días.
   Costes: en el chat, no en el repo.
 - Riesgo regulatorio: bajo/medio (no lleva marcado CE). Obligaciones: etiquetado textil (RD 928/1987 y Reglamento 1007/2011: composición
@@ -40,15 +40,32 @@ Criterios: poco riesgo legal (sin electrónica, sin contacto con alimentos, sin 
 ligero, todo el año, sin tallas de ropa, con referencia premium real en el mercado.
 - Candidata recomendada: funda de almohada de seda de morera (22 momme según el proveedor; SIN VERIFICAR).
   Referencias en España: LILYSILK ~60 €, Drowsy 59–79 €, Slip 112 € (Sephora). Peso ~100–120 g, envío desde China 4–8 días.
-  Proveedores CJ revisados: CJYD2044363 (50×70, 51×76, 65×65, opción caja), CJYD2890611 (48×74, 51×66, 51×76, 51×91),
-  CJYD2755019 (dice «OEKO Certification»: certificado sin ver), CJYD3783867 (set funda + antifaz + coletero en caja; stock sin confirmar).
-  Descartados: CJJT1909334 (se llama «Silk» pero es poliéster/PU), CJJT1081896 (ficha incoherente), CJYD3583326 (título 22 momme,
-  variantes 19 momme), CJNS3580093 (fotos con documentos de identidad chinos).
+  Proveedores CJ revisados (referencias en el chat, no en el repo): cuatro fichas con medidas 50×70, 51×76, 65×65, 48×74, 51×66
+  y 51×91; una dice tener certificado OEKO-TEX (sin ver) y otra es un set de funda + antifaz + coletero en caja (stock sin confirmar).
+  Descartadas: una que se llama «Silk» pero es poliéster/PU, una con ficha incoherente, una con título de 22 momme y variantes
+  de 19 momme, y una con fotos que muestran documentos de identidad.
 - Medidas en España: lo habitual son 45×75, 50×75, 50×70, 40×70 y fundas largas 45×110/135/155. CJ no tiene las largas.
 - Antes de decidir: muestras de 2–3 proveedores, análisis de composición y gramaje en laboratorio, fabricante con dirección,
   etiqueta en español, certificado OEKO-TEX si se quiere mencionar. Sin promesas de piel o pelo.
 - Otras revisadas y peor valoradas: antifaz de seda (precio bajo, mejor como complemento), tarjetero de piel (muy genérico),
   soporte de portátil de aluminio (envío caro).
+
+## Fase 1 — investigación de producto no tecnológico (24/12/2026)
+Encargo: un producto físico sin tecnología, con demanda alta y sostenida, proveedores viables y opción de personalizar.
+Tienda revisada solo en modo lectura (sin cambios). Sin contactar con proveedores ni comprar muestras.
+- Finalistas y puntuación sobre 100 (demanda sobre 30; mínimo 22 para recomendar):
+  calcetines antideslizantes de pilates 67 (demanda 23), funda de almohada de seda 61 (21), collar de perro personalizado 59 (22).
+- Recomendación provisional, con confianza media-baja: calcetines antideslizantes de pilates, en packs de colores con marca propia.
+  Señales: reseñas en Amazon.es, categoría propia en Decathlon.es, índices de tendencia al alza (globales), estudios que los exigen,
+  crecimiento de los estudios boutique en España. Límites: sin Google Trends de España, pico estacional en diciembre, mucha competencia
+  barata, ticket bajo (margen estrecho antes de publicidad).
+- Descartados en la lista inicial: funda de pala de pádel personalizada (demanda del producto sin probar), antifaz de seda (ticket bajo),
+  manta con capucha (ya descartada).
+- Pendiente antes de decidir: Google Trends España (5 años), ranking en Amazon.es, Biblioteca de anuncios de Meta, preguntar a estudios.
+- Riesgos a cerrar: composición textil en español, material de los puntos de agarre (si es PVC, informe de ftalatos REACH),
+  talla única 35–42, desistimiento por higiene (pendiente de asesoramiento), GPSR (fabricante y persona responsable en la UE),
+  derecho de aduana de 3 € e IVA por IOSS.
+- Informe completo, con fuentes, proveedores y costes: página privada del usuario en claude.ai (no en el repo).
 
 ## Restos de MAISON DUVAL en esta tienda (pendiente de que el usuario diga si se borran)
 Tema «MAISON DUVAL» sin publicar, 14 fotos md-*, 6 definiciones custom.*, páginas aviso-legal, politica-de-privacidad y politica-de-cookies.
