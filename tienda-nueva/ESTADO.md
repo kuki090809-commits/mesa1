@@ -72,5 +72,22 @@ Tienda revisada solo en modo lectura (sin cambios). Sin contactar con proveedore
   desde la sesión en la nube: el usuario debe mirar Google Trends España (5 años) para confirmar o descartar.
 - Informe completo, con fuentes, proveedores y costes: página privada del usuario en claude.ai (no en el repo).
 
+## Fase 2 — producto elegido: funda de almohada de seda (25/12/2026)
+El usuario elige la funda de seda (aunque sacó 21/30 en demanda, por debajo del mínimo de 22) y da permiso para todo.
+- Contacto enviado: ticket de CJ **T202612251904121271** (25/12/2026), tipo «Service Consultation → Products & Package
+  Customization», estado AWAITING_CJ_REPLY. Pregunta por seda real y certificado OEKO-TEX, medida 50×75, logo (etiqueta tejida
+  o bordado), caja regalo con logo, tarjeta, stock en su almacén con envío pedido a pedido, muestras a España, fabricante (GPSR)
+  e IOSS. Nombre de marca pendiente; sin datos de contacto en el mensaje.
+  Para ver respuestas: `POST ticket/list`, `GET ticket/detail?ticketId=…`, `GET ticket/messages?ticketId=…`.
+- CJ ya contestó en el ticket anterior de MAISON DUVAL (ahora caducado): hace logo solo para marca propia, pedido mínimo 100.
+- Tres caminos: (A) CJ dropshipping con caja de marca (su web dice caja desde 1 unidad; sin confirmar); (B) tanda de 50–100
+  con un fabricante (Yasha Silk o WiseSilk, Suzhou; también Taihu Snow y YIXI) guardada en el almacén de CJ o en España;
+  (C) impresión bajo demanda (Contrado, con app de Shopify; Art of Where, 14 momme). Recomendado: A ya, y pedir presupuesto para B.
+- Mensaje para fabricantes preparado, sin enviar (los formularios piden los datos del usuario; su correo solo se comparte con CJ).
+- Pendiente del usuario: nombre de marca y logo en vector; enviar el mensaje a los fabricantes; pagar muestras.
+- Antes de vender: muestras de 2–3 proveedores, análisis de composición, certificado OEKO-TEX comprobado, etiqueta en español,
+  fabricante en la ficha, sin promesas de pelo o piel.
+- Comparativa completa con costes y SKUs: página privada del usuario en claude.ai (no en el repo).
+
 ## Restos de MAISON DUVAL en esta tienda (pendiente de que el usuario diga si se borran)
 Tema «MAISON DUVAL» sin publicar, 14 fotos md-*, 6 definiciones custom.*, páginas aviso-legal, politica-de-privacidad y politica-de-cookies.
