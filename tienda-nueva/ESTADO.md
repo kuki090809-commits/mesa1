@@ -54,7 +54,8 @@ ligero, todo el año, sin tallas de ropa, con referencia premium real en el merc
 Encargo: un producto físico sin tecnología, con demanda alta y sostenida, proveedores viables y opción de personalizar.
 Tienda revisada solo en modo lectura (sin cambios). Sin contactar con proveedores ni comprar muestras.
 - Finalistas y puntuación sobre 100 (demanda sobre 30; mínimo 22 para recomendar):
-  calcetines antideslizantes de pilates 67 (demanda 23), funda de almohada de seda 61 (21), collar de perro personalizado 59 (22).
+  calcetines antideslizantes de pilates 66 (demanda 23; era 67 antes de la revisión en España), funda de almohada de seda 61 (21),
+  collar de perro personalizado 59 (22).
 - Recomendación provisional, con confianza media-baja: calcetines antideslizantes de pilates, en packs de colores con marca propia.
   Señales: reseñas en Amazon.es, categoría propia en Decathlon.es, índices de tendencia al alza (globales), estudios que los exigen,
   crecimiento de los estudios boutique en España. Límites: sin Google Trends de España, pico estacional en diciembre, mucha competencia
@@ -65,6 +66,10 @@ Tienda revisada solo en modo lectura (sin cambios). Sin contactar con proveedore
 - Riesgos a cerrar: composición textil en español, material de los puntos de agarre (si es PVC, informe de ftalatos REACH),
   talla única 35–42, desistimiento por higiene (pendiente de asesoramiento), GPSR (fabricante y persona responsable en la UE),
   derecho de aduana de 3 € e IVA por IOSS.
+- Revisión en España (25/12/2026): el producto está en Primark (categoría «Calcetines de Pilates», 2 pares a 4,50 €), Decathlon,
+  Sprinter, Oysho y otras tiendas; TikTok tiene contenido en español. Todo mide oferta o actividad, no búsquedas ni ventas.
+  Competencia baja de 5 a 4 por el precio de Primark. Demanda sigue en 23/30. Google Trends y Amazon.es no se pueden abrir
+  desde la sesión en la nube: el usuario debe mirar Google Trends España (5 años) para confirmar o descartar.
 - Informe completo, con fuentes, proveedores y costes: página privada del usuario en claude.ai (no en el repo).
 
 ## Restos de MAISON DUVAL en esta tienda (pendiente de que el usuario diga si se borran)
