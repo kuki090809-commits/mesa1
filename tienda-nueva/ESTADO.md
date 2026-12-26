@@ -80,10 +80,18 @@ El usuario elige la funda de seda (aunque sacó 21/30 en demanda, por debajo del
   e IOSS. Nombre de marca pendiente; sin datos de contacto en el mensaje.
   Para ver respuestas: `POST ticket/list`, `GET ticket/detail?ticketId=…`, `GET ticket/messages?ticketId=…`.
 - CJ ya contestó en el ticket anterior de MAISON DUVAL (ahora caducado): hace logo solo para marca propia, pedido mínimo 100.
+- 26/12/2026: CJ respondió al ticket de la seda: logo en el producto desde 200–500 unidades por artículo; caja regalo y tarjeta
+  con logo desde 500; para presupuestar pide archivos de diseño, medidas y acabados. No respondió a seda/certificado, 50×75,
+  muestras, fabricante ni IOSS: se le volvió a preguntar el mismo día (estado AWAITING_CJ_REPLY). También se le preguntó qué
+  opción de su web de embalaje empieza en 1 unidad.
+- Recomendación revisada: probar con la funda de CJ sin logo (caja neutra) y hacer la marca en producto con un fabricante
+  (Yasha Silk o WiseSilk, 50–100), que pide menos que CJ.
+- El usuario pidió que yo envíe el mensaje a Yasha Silk y WiseSilk: sus webs están bloqueadas por la red de la sesión;
+  falta que permita yashasilk.com y www.wisesilk.com.
 - Tres caminos: (A) CJ dropshipping con caja de marca (su web dice caja desde 1 unidad; sin confirmar); (B) tanda de 50–100
   con un fabricante (Yasha Silk o WiseSilk, Suzhou; también Taihu Snow y YIXI) guardada en el almacén de CJ o en España;
   (C) impresión bajo demanda (Contrado, con app de Shopify; Art of Where, 14 momme). Recomendado: A ya, y pedir presupuesto para B.
-- Mensaje para fabricantes preparado, sin enviar (los formularios piden los datos del usuario; su correo solo se comparte con CJ).
+- Mensaje para fabricantes preparado, sin enviar todavía (pendiente de permitir esos dos sitios en la red).
 - Pendiente del usuario: nombre de marca y logo en vector; enviar el mensaje a los fabricantes; pagar muestras.
 - Antes de vender: muestras de 2–3 proveedores, análisis de composición, certificado OEKO-TEX comprobado, etiqueta en español,
   fabricante en la ficha, sin promesas de pelo o piel.
